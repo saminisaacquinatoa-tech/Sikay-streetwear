@@ -1,0 +1,69 @@
+body{
+background:#0a0f0f;
+font-family:Arial;
+margin:0;
+color:white;
+}
+
+.top{
+background:#0F2E2E;
+text-align:center;
+padding:30px;
+}
+
+.top h1{
+margin:0;
+font-size:40px;
+letter-spacing:3px;
+}
+
+.catalogo{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+padding:40px;
+}
+
+.card{
+background:#111;
+border-radius:10px;
+width:250px;
+text-align:center;
+padding:15px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+box-shadow:0 0 15px #0F2E2E;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card h3{
+margin:10px 0;
+}
+
+.card span{
+color:#0F2E2E;
+font-weight:bold;
+font-size:18px;
+}
+
+.buy{
+background:#0F2E2E;
+border:none;
+padding:10px 20px;
+color:white;
+cursor:pointer;
+border-radius:5px;
+margin-top:10px;
+}
+
+.buy:hover{
+background:#145050;
+}
